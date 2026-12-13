@@ -1,16 +1,54 @@
-# React + Vite
+# 🛒 Target Tranzaksiya
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time product manager built with **React** and **Firebase Firestore**. Add products with a title, price and image URL; the list updates instantly for everyone, and items can be deleted with one click.
 
-Currently, two official plugins are available:
+🔗 **Live demo:** [target-tranzaksiya.vercel.app](https://target-tranzaksiya.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ **Add products** — title, price and image URL through a validated form
+- ⚡ **Real-time updates** — data is synced live with Firestore `onSnapshot`
+- 🗑️ **Delete products** — remove any item instantly
+- 🔔 **Toast notifications** — success and error messages with `react-toastify`
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Tool | Purpose |
+|---|---|
+| React 19 | UI and state management (`useState`, `useEffect`) |
+| Firebase Firestore | Cloud database with real-time listeners |
+| React Toastify | User notifications |
+| Vite | Development server and build tool |
+| ESLint | Code quality |
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/DevShohruhmirzo/target-tranzaksiya.git
+cd target-tranzaksiya
+npm install
+npm run dev
+```
+
+Firebase settings live in `src/firebase/Config.js` — replace them with your own Firebase project config to use your own database.
+
+## 📁 Project Structure
+
+```
+src/
+├── firebase/
+│   └── Config.js   # Firebase initialization
+├── App.jsx         # Form, list and Firestore logic
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## 👤 Author
+
+**Shohruhmirzo Nomonjonov** — [GitHub](https://github.com/DevShohruhmirzo) · [Telegram](https://t.me/Shohruhmirzo03)
